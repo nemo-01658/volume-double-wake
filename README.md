@@ -1,13 +1,13 @@
-# Volume Double Wake
+# Nemox
 
 An Android 11+ utility that turns the screen on when **Volume Down is pressed twice quickly**. It does not unlock the phone.
 
 ## Install and use
 
 1. Install the APK from the GitHub Release.
-2. Open **Volume Double Wake**.
+2. Open **Nemox**.
 3. Tap **Enable Accessibility Service**.
-4. Enable **Volume Double Wake** in Android Accessibility settings.
+4. Enable **Nemox** in Android Accessibility settings.
 5. Lock the phone and press Volume Down twice within about 450 ms.
 
 The app uses Accessibility Service key-event filtering because normal Android apps cannot receive volume-button events while in the background. It does not read screen content or access the internet.
