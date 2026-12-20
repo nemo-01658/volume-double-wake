@@ -10,6 +10,8 @@ An Android 11+ utility that turns the screen on when **Volume Down is pressed tw
 4. Enable **Nemox** in Android Accessibility settings.
 5. Lock the phone and press Volume Down twice within about 450 ms.
 
+The app checks the public GitHub Releases feed for a newer APK and shows an update button when one is available. Android still asks for confirmation before installing an APK.
+
 The app uses Accessibility Service key-event filtering because normal Android apps cannot receive volume-button events while in the background. It does not read screen content or access the internet.
 
 ## Limitations
