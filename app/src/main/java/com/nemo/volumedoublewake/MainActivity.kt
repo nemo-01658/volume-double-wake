@@ -94,7 +94,7 @@ class MainActivity : android.app.Activity() {
     private fun instructionsSection(): View = card().apply {
         val content = LinearLayout(context).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(18), dp(16), dp(18), dp(18)) }
         content.addView(label("HOW TO USE"))
-        val steps = listOf("1  Lock your phone screen", "2  Press Volume Down twice quickly", "3  The screen will wake; it will stay locked")
+        val steps = listOf("1  Lock your phone screen", "2  Press Volume Down twice quickly", "3  Or cover and uncover the proximity sensor twice", "4  The screen will wake; it will stay locked")
         steps.forEach { step ->
             content.addView(TextView(context).apply {
                 text = step; textSize = 15f; setTextColor(ink); setPadding(0, dp(12), 0, 0)
