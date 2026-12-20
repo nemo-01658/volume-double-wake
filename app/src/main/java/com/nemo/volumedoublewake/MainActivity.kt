@@ -40,8 +40,9 @@ class MainActivity : android.app.Activity() {
             setOnClickListener { startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)) }
         }
         updateButton = Button(this).apply {
-            text = "Check for updates"
-            visibility = Button.GONE
+            text = "Check for updates (v${BuildConfig.VERSION_NAME})"
+            visibility = Button.VISIBLE
+            setOnClickListener { checkForUpdates() }
         }
         root.addView(title, ViewGroup.LayoutParams(-1, -2))
         root.addView(info, ViewGroup.LayoutParams(-1, -2))
@@ -71,7 +72,7 @@ class MainActivity : android.app.Activity() {
         UpdateChecker.check { result ->
             runOnUiThread {
                 if (result == null) {
-                    updateButton.text = "No updates available"
+                    updateButton.text = "No updates available (v${BuildConfig.VERSION_NAME})"
                     updateButton.setOnClickListener { checkForUpdates() }
                 } else {
                     updateButton.text = "Update available: v${result.version}"

@@ -10,7 +10,7 @@ import java.util.regex.Pattern
 
 object UpdateChecker {
     private const val LATEST_RELEASE_API = "https://api.github.com/repos/nemo-01658/volume-double-wake/releases/latest"
-    private const val CURRENT_VERSION = "1.0.3"
+    private val CURRENT_VERSION: String = BuildConfig.VERSION_NAME
     private val executor = Executors.newSingleThreadExecutor()
 
     data class Result(val version: String, val downloadUrl: String)
