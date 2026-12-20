@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Volume Double Wake</string>
+    <string name="accessibility_description">Detects two quick Volume Down presses and wakes the screen.</string>
+</resources>
