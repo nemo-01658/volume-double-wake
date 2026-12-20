@@ -1,6 +1,7 @@
 package com.nemo.volumedoublewake
 
 import android.accessibilityservice.AccessibilityService
+import android.accessibilityservice.AccessibilityServiceInfo
 import android.view.KeyEvent
 import android.view.accessibility.AccessibilityEvent
 import android.os.PowerManager
